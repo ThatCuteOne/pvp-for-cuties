@@ -1,3 +1,3 @@
-# PVP for Cuties v1.6.2
-- Vulkan support
-- respackopts option for better compatiblity with 3d totem texturepacks
+# PVP for Cuties v1.6.3
+- update to 26.3
+_glow trims currently dont work yet sorry_
