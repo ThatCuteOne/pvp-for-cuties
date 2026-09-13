@@ -2,9 +2,9 @@
     "pack": {
         "description": "By §dCuties §rfor §dCuties :3\n         §8[1.21+]",
         "pack_format": 48,
-        "supported_formats": [48,88],
+        "supported_formats": [48,97],
         "min_format":48,
-        "max_format":88,
+        "max_format":97,
         "authors":[
             {
                 "name":"ThatCuteOne",
@@ -90,6 +90,12 @@
                 "min_format": 88,
                 "directory": "overlay_26.2",
                 "formats": [88,200]
+            },
+            {
+                "max_format": 200,
+                "min_format": 97,
+                "directory": "overlay_26.3",
+                "formats": [97,200]
             }
 		]
 	}
